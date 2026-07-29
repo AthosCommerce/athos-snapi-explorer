@@ -45,13 +45,12 @@ const autocompleteRequest = {
 	},
 };
 
-const globals = `{
-	// add your site's siteId to proceed with testing
-	"siteId": ""
-}`;
+const globals = {
+	siteId: 'your-site-id',
+};
 
 export const defaults = {
 	autocompleteRequest: JSON.stringify(autocompleteRequest, null, 2),
 	searchRequest: JSON.stringify(searchRequest, null, 2),
-	globals,
+	globals: JSON.stringify(globals, null, 2),
 };
