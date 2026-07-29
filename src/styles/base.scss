@@ -1,3 +1,5 @@
+@use 'sass:color';
+
 $athosBlue: #1d4990;
 $athosCyan: #00aeef;
 $redish: #b64a32;
@@ -108,7 +110,7 @@ body {
 			color: $gray;
 		}
 		.reserved {
-			color: lighten($redish, 20%);
+			color: color.adjust($redish, $lightness: 20%);
 		}
 		.variable {
 			color: $athosBlue;
@@ -318,7 +320,7 @@ body {
 				}
 
 				&.warn {
-					background-color: lighten($orangey, 44%);
+					background-color: color.adjust($orangey, $lightness: 44%);
 					border-color: $orangey;
 
 					.instantiate {
@@ -329,7 +331,7 @@ body {
 				}
 
 				&.error {
-					background-color: lighten($redish, 50%);
+					background-color: color.adjust($redish, $lightness: 50%);
 					border-color: $redish;
 
 					.instantiate {
