@@ -29,7 +29,7 @@ const app = {
 		],
 	},
 	output: {
-		path: __dirname + '/dist',
+		path: __dirname + '/docs',
 		filename: 'athosSnapiExplorer.js',
 	},
 	plugins: [

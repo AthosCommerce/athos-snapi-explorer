@@ -5,7 +5,7 @@
 	"main": "index.js",
 	"private": true,
 	"scripts": {
-		"build": "rm -fr dist && webpack --mode=production",
+		"build": "rm -fr docs && webpack --mode=production && touch docs/.nojekyll",
 		"clean": "rm -rf ./node_modules && rm -f ./package-lock.json",
 		"dev": "webpack serve"
 	},
